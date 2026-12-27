@@ -1,4 +1,4 @@
-# Horizon-Aware Forecasting of Hypertension Prevalence and Mean Total Cholesterol in Chinese Men: A Leakage-Controlled Benchmark Across Statistical, Machine-Learning, and Neural Models
+# Horizon-Aware Forecasting of Hypertension Prevalence and Mean Total Cholesterol in Chinese Men: Retrospective Leakage-Controlled Benchmark Study Comparing Statistical, Machine-Learning, and Neural Models
 
 This public reproducibility package accompanies the fully sourced Round-2 benchmark. It provides the frozen protocol and configurations, executable software, focused tests, non-source-bearing aggregate results, and publication figures that do not reproduce the annual source series.
 
@@ -65,6 +65,32 @@ Predictive-interval coverage was generally below nominal levels and is descripti
 
 ## Citation and licensing
 
-Please cite the study and both source publications when using this package. Project software is provided under the MIT License in `LICENSE`. That software licence does not grant rights in NCD-RisC or WHO data and does not relicense the aggregate results or publication figures; see `NOTICE.md` and `DATA_ACCESS.md`.
+Please cite the published study and both source publications when using this package.
+
+### Published study
+
+Lai W, Subhan F, Zhou N, Khan J. **Horizon-Aware Forecasting of Hypertension Prevalence and Mean Total Cholesterol in Chinese Men: Retrospective Leakage-Controlled Benchmark Study Comparing Statistical, Machine-Learning, and Neural Models.** *JMIR Medical Informatics*. 2026;14:e99686. Published November 11, 2026. DOI: [10.2196/99686](https://doi.org/10.2196/99686). [Published article](https://medinform.jmir.org/2026/1/e99686).
+
+Machine-readable citations are provided in [CITATION.bib](CITATION.bib) and [CITATION.cff](CITATION.cff). The preferred citation is the published article; its DOI identifies the article, not a separately archived software release.
+
+### Frozen reproducibility release
 
 The immutable release identifier for this package is `v2.0.0-round2`.
+
+- [Frozen release](https://github.com/fazlisubhanse/cardiovascular-forecasting-benchmark/releases/tag/v2.0.0-round2), published September 4, 2026.
+- [Exact benchmark commit](https://github.com/fazlisubhanse/cardiovascular-forecasting-benchmark/tree/8a5ee04a5cb39b73fd2740e841bb685887e3a3ad): `8a5ee04a5cb39b73fd2740e841bb685887e3a3ad`.
+
+When reporting a reproduction, record this tag and commit in addition to citing the article. Citation-only documentation updates do not change or supersede the frozen benchmark. For release integrity checks, use the tagged snapshot: `MODE_A_RELEASE_MANIFEST.csv` and `MODE_A_SHA256SUMS.txt` describe that snapshot, including its original README, rather than later documentation changes.
+
+### Source publications
+
+- **Hypertension (ASPH):** NCD Risk Factor Collaboration (NCD-RisC). Worldwide trends in hypertension prevalence and progress in treatment and control from 1990 to 2019: a pooled analysis of 1201 population-representative studies with 104 million participants. *The Lancet*. 2021;398(10304):957–980. DOI: [10.1016/S0140-6736(21)01330-1](https://doi.org/10.1016/S0140-6736%2821%2901330-1).
+- **Total cholesterol (MTC):** NCD Risk Factor Collaboration (NCD-RisC). Repositioning of the global epicentre of non-optimal cholesterol. *Nature*. 2020;582(7810):73–77. DOI: [10.1038/s41586-020-2338-1](https://doi.org/10.1038/s41586-020-2338-1).
+
+Obtain the source files from their official hosts and follow [DATA_ACCESS.md](DATA_ACCESS.md). The WHO indicator is used only for transcription and rounding consistency checks, not independent corroboration; its own attribution requirements and terms continue to apply.
+
+### Licensing boundaries
+
+Project software is provided under the MIT License in `LICENSE`. That software licence does not grant rights in NCD-RisC or WHO data and does not relicense the aggregate results or publication figures; see `NOTICE.md` and `DATA_ACCESS.md`.
+
+The published JMIR article has its own [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/), subject to the attribution and copyright notice on the [article page](https://medinform.jmir.org/2026/1/e99686). That publication licence does not change this package's licensing boundaries or establish redistribution rights for separately hosted source datasets. Source CSVs, extracted annual values, source-bearing prediction ledgers, checkpoints, and source-series graphics remain excluded under the existing package policy. This citation update grants no additional reuse rights.

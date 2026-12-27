@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+type: software
+title: "cardiovascular-forecasting-benchmark: Round-2 Fully Sourced Benchmark"
+message: >-
+  Please cite the published JMIR article in preferred-citation and both
+  NCD-RisC source publications listed in README.md. For reproducibility,
+  also report the frozen release tag and commit below. Original project
+  software is MIT-licensed; see LICENSE, NOTICE.md, and DATA_ACCESS.md
+  for the distinct terms governing data, results, figures, and documents.
+# Software credit follows the published article's Authors' Contributions.
+# All four article authors, in publication order, appear in preferred-citation.
+authors:
+  - family-names: Lai
+    given-names: Weiguo
+version: "v2.0.0-round2"
+date-released: "2026-09-04"
+commit: "8a5ee04a5cb39b73fd2740e841bb685887e3a3ad"
+repository-code: "https://github.com/fazlisubhanse/cardiovascular-forecasting-benchmark"
+url: "https://github.com/fazlisubhanse/cardiovascular-forecasting-benchmark/releases/tag/v2.0.0-round2"
+# No root DOI: the article DOI does not identify the software release.
+# No blanket licence field: the package contains materials with different rights.
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Lai
+      given-names: Weiguo
+    - family-names: Subhan
+      given-names: Fazli
+    - family-names: Zhou
+      given-names: Nana
+    - family-names: Khan
+      given-names: Jawad
+  title: "Horizon-Aware Forecasting of Hypertension Prevalence and Mean Total Cholesterol in Chinese Men: Retrospective Leakage-Controlled Benchmark Study Comparing Statistical, Machine-Learning, and Neural Models"
+  journal: "JMIR Medical Informatics"
+  year: 2026
+  month: 11
+  date-published: "2026-11-11"
+  volume: 14
+  # JMIR's electronic article locator, represented as the citation start field.
+  start: "e99686"
+  doi: "10.2196/99686"
+  url: "https://medinform.jmir.org/2026/1/e99686"
+  issn: "2291-9694"
